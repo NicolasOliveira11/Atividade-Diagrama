@@ -15,9 +15,9 @@ Componentes	Atividades
 
 # Sistema de Lanchonete
 
-## Fluxograma do pedido
+## Código do fluxograma
 
-```mermaid
+```text
 flowchart TD
  i((Início)) --> a[Cliente faz o pedido]
  a --> b[Registrar pedido]
