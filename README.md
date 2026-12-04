@@ -13,16 +13,11 @@ Classes	Casos de uso
 Pacotes	Sequência
 Componentes	Atividades
 
+# Sistema de Lanchonete
 
-Estados<img width="1800" height="4744" alt="Pedido de Lanche Flow-2026-12-04-233601" src="https://github.com/user-attachments/assets/db946f55-423b-4e5b-878c-b6a2ce27b3d3" />
+## Fluxograma do pedido
 
-
-
-
-
-
-
-
+```mermaid
 flowchart TD
  i((Início)) --> a[Cliente faz o pedido]
  a --> b[Registrar pedido]
@@ -33,3 +28,7 @@ flowchart TD
  g --> f(((Fim)))
  d -->|não| x[Avisar o cliente]
  x --> f
+```
+
+
+Estados<img width="1800" height="4744" alt="Pedido de Lanche Flow-2026-12-04-233601" src="https://github.com/user-attachments/assets/db946f55-423b-4e5b-878c-b6a2ce27b3d3" />
