@@ -16,6 +16,13 @@ Componentes	Atividades
 
 Estados<img width="1800" height="4744" alt="Pedido de Lanche Flow-2026-12-04-233601" src="https://github.com/user-attachments/assets/db946f55-423b-4e5b-878c-b6a2ce27b3d3" />
 
+
+
+
+
+
+
+
 flowchart TD
  i((Início)) --> a[Cliente faz o pedido]
  a --> b[Registrar pedido]
